@@ -1,38 +1,193 @@
-.App {
-  text-align: center;
+:root{--accent:#0b74de;--muted:#666}
+body{
+    font-family: Iransans;
+    margin:0; 
+    background:#f5f7fb; 
+    color:#111;
+    position: relative;
+}
+.rtl {
+    direction: rtl;
+    text-align: right;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.ltr {
+    direction: ltr;
+    text-align: left;
+}
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 20px;
+    background:#fff;
+    box-shadow:0 1px 6px rgba(0,0,0,.05)
+}
+.intro{
+    display: flex;
+    width: 100%;
+    height: 120px;
+    flex-direction: column;
+    align-items: center;
+}
+.show-btn{
+    height: 80px;
+    border: none;
+    background-color: #338be3;
+    border-radius: 1rem;
+    border: 1px solid rgb(151, 151, 255);
+    font-family: Iransans;
+    color: white;
+    width: 120px;
+    margin: auto;
+}
+header{
+    flex-direction: column;
+
+}
+header div{
+    position: absolute;
+    left: 1rem;
+    background-color: #d6d6d6;
+    border-radius: 0.5rem;
+    padding: 0.25rem;
+    width: 70px;
+    height: 25px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.brand{
+    font-weight:700;
+    color:var(--accent);
+    text-decoration:none;
+    margin: auto;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.container{
+    padding:20px;
+    max-width:1100px;
+    margin:24px auto;
 }
-
-.App-link {
-  color: #61dafb;
+.products{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
 }
+.products nav a{
+    display: flex;
+    justify-content: center;
+    margin: 2rem auto;
+    text-decoration: none;
+    list-style-type: none;
+    font-weight: 900;
+    font-size: 1.5rem;
+    border-right: 1rem solid #338be3;
+    color: #111;
+    padding-right: 1rem;
+}
+.controls{
+    display:flex;
+    gap:10px;
+    margin-bottom:16px;
+    align-items:center;
+    justify-content: space-between;
+}
+.controls input{
+    padding:8px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    font-family: Iransans;
+}
+.controls select{
+    padding:8px;
+    border-radius:6px;
+    font-family: Iransans;
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+}
+.search{
+    display: flex;
+    gap: 0.5rem;
+}
+.search div{
+    display: flex;
+    align-items: center;
+}
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+    gap:16px
+}
+.card{
+    background:#fff;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 14px rgba(18,38,63,.06);
+    transition:transform .15s
+}
+.card:hover{
+    transform:translateY(-6px)
+}
+.img-wrap{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#fafafa
+}
+.img-wrap img{
+    width: 100%;
+}
+.card-body{
+    padding:12px
+}
+.card-body h3{
+    margin:0 0 6px;
+    font-size:16px;
+    list-style-type: none;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    color: #111;
+}
+.price{
+    color:var(--accent);
+    font-weight:700;
+    display: flex;
+    justify-content: center;
+    background-color: #0b74de;
+    color: white;
+    padding: 1rem;
+}
+.meta{
+    font-size:12px;
+    color:var(--muted);
+    margin-top:6px
+}
+.detail-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-top:12px
+}
+.detail img{
+    max-width:100%;
+    border-radius:8px
+}
+.detail a:first-child{
+    position: absolute;
+    left: 1rem;
+    border: 1px solid rgb(145, 180, 255);
+    color: rgb(38, 38, 38);
+    border-radius: 20px;
+    padding: 1rem;    
+    
+}
+.footer{
+    text-align:center;
+    padding:18px 0;
+    color:#777;
+    background:#fff;
+    margin-top:32px
+}
+@media (max-width:720px){
+    .detail-grid{
+        grid-template-columns:1fr
+    } 
 }

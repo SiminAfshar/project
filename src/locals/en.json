@@ -1,0 +1,14 @@
+{
+  "title": "Shopping",
+  "search": "Search...",
+  "sort": "Sort",
+  "priceAsc": "Price: Low to High",
+  "priceDesc": "Price: High to Low",
+  "products": "Products",
+  "loading": "Loading...",
+  "showProductsBtn": "show Products ",
+  "intro": "Click to see products",
+  "count": "count",
+  "back": "back to home"
+
+}
